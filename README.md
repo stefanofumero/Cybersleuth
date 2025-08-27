@@ -1,9 +1,12 @@
-# LLM-based Cybersecurity Forensics Agent
+# Single Agent Architecture
 
 This project implements a LangGraph-based AI agent capable of performing autonomous forensic analysis on network events captured in `.pcap` files.  
-Given a benchmark dataset, the agent detects vulnerabilities (e.g., CVEs), identifies affected services, and produces structured reports. 
+The architecture structure represents the ***Single Agent***, reported in the image below:
 
-The current version represent the ***Single agent***. The system receives the complete list of frames and is equipped with a tool to open and inspect one or more paylods. 
+![alt text](architecture/single_agent.png)  s
+
+
+Given a benchmark dataset, the agent detects vulnerabilities (e.g., CVEs), identifies affected services, and produces structured reports. The system receives the complete list of frames and is equipped with a tool to open and inspect one or more paylods. 
 
 ---
 
