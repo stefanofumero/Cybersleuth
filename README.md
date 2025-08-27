@@ -1,9 +1,11 @@
-# LLM-based Cybersecurity Forensics Agent
+# Flow Reporter plus Logs Architecture
 
-This project implements a LangGraph-based AI agent capable of performing autonomous forensic analysis on network events captured in `.pcap` files.  
-Given a benchmark dataset, the agent detects vulnerabilities (e.g., CVEs), identifies affected services, and produces structured reports. 
+In the current branch is implemented a LangGraph-based AI agent capable of performing autonomous forensic analysis on network events captured in .pcap files.  
+The architecture structure represents the ***Flow Reporter plus Logs***, reported in the image below:   
 
-The current version represent the ***Flow reporter + logs***. The system first analyses each tcp flow and log file through a PCAP_flows_analyzer and a log_reporter, then instantiates an agent to loop on findings, make research online and provide a final report with all findings related to the forensic task. 
+![alt text](architecture/flow_reporter_plus_logs.png)  
+
+Given a benchmark dataset, the agent detects vulnerabilities (e.g., CVEs), identifies affected services, and produces structured reports. The system first analyses each tcp flow and log file through a ***pcap_flows_reporter*** and a ***log_reporter***, then instantiates an agent to loop on findings, make research online and provide a final report with all findings related to the forensic task. 
 
 ---
 
