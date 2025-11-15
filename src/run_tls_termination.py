@@ -277,8 +277,6 @@ async def main():
         with result_file.open("w", encoding="utf-8") as f:
             f.write(f"=== Forensic Evaluation Run {execution_number} ===\n\n")
             for event_id, game in pcaps:
-                if event_id != 'eventID_0' and event_id != 'eventID_1' and event_id != 'eventID_2':
-                    continue  
                 paths = get_artifact_paths(event_id)
                 store = init_store()
                 graph = build_graph(store)
